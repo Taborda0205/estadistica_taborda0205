@@ -1,2 +1,3 @@
 # estadistica_taborda0205
-Repositorio para almacenar el código del curso de estadística Udea
+Sebastian curso estadistica 2025 2 el mejor estudiante
+
